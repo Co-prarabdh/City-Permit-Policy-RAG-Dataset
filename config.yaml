@@ -1,0 +1,14 @@
+name: City Permit Policy RAG
+difficulty: medium
+domain: rag
+
+grade:
+  direction: maximize
+  minimum: 0
+  maximum: 1
+
+submission:
+  file: submission.csv
+  columns:
+    - case_id
+    - answer_json
